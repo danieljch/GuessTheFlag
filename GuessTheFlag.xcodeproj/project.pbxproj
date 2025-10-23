@@ -10,7 +10,6 @@
 		309733122760EB88001ABB1A /* GuessTheFlagApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309733112760EB88001ABB1A /* GuessTheFlagApp.swift */; };
 		309733142760EB88001ABB1A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309733132760EB88001ABB1A /* ContentView.swift */; };
 		309733162760EB89001ABB1A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 309733152760EB89001ABB1A /* Assets.xcassets */; };
-		309733192760EB89001ABB1A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 309733182760EB89001ABB1A /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -125,7 +124,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				309733192760EB89001ABB1A /* Preview Assets.xcassets in Resources */,
 				309733162760EB89001ABB1A /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -243,6 +241,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				LLVM_LTO = YES_THIN;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -254,9 +253,15 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				SWIFT_REFLECTION_METADATA_LEVEL = none;
+				COMPRESS_PNG_FILES = YES;
+				PRESERVE_PNG_FILES = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -296,11 +301,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_OPTIMIZATION = space;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"GuessTheFlag/Preview Content\"";
 				DEVELOPMENT_TEAM = 399AB4SP84;
-				ENABLE_PREVIEWS = YES;
+				ENABLE_PREVIEWS = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
